@@ -1,6 +1,6 @@
-### Oi, eu sou a Letícia
+### whoami
 
-Estudo Cibersegurança na PUCPR e estou me preparando pra CompTIA Security+. Gosto mais da parte em que segurança vira coisa concreta: configurar a detecção, escrever a regra, ver o alerta chegar e entender por que ele chegou.
+Analista e acadêmica de Cibersegurança e estou me preparando pra CompTIA Security+. Estou entrando no meu último ano da faculdade na PUCPR. Gosto mais da parte em que segurança vira coisa concreta: configurar a detecção, escrever a regra, ver o alerta chegar e entender por que ele chegou.
 
 **Projetos**
 
