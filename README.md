@@ -4,7 +4,7 @@ I'm a cybersecurity analyst and student, starting my final year at PUCPR (Brazil
 
 **Projects**
 
-- [**lustre-decor**](https://github.com/lehtici4/lustre-decor): a lab e-commerce built on Zero Trust principles. Admin access through Twingate, WAF with the OWASP CRS, mTLS between services, MFA, an OpenBao secrets vault, Docker Swarm, and detection with Wazuh, Falco and Fail2ban (with rules and decoders I wrote).
+- [**lustre-decor**](https://github.com/lehtici4/lustre-decor): a lab e-commerce built on Zero Trust principles. Admin access through Twingate, WAF with the OWASP CRS, mTLS between services, MFA, an OpenBao secrets vault, Docker Swarm, and detection with Wazuh, Falco and Fail2ban, including custom Wazuh rules and decoders.
 - [**MedMatch**](https://github.com/lehtici4/MedMatch): a medical appointment system built as microservices, with a CI/CD pipeline (tests, SAST, SCA) and deployment to Kubernetes through a self-hosted runner.
 
 **DevSecOps coursework**
@@ -26,7 +26,7 @@ Sou analista e acadêmica de Cibersegurança (entrando no último ano na PUCPR) 
 
 **Projetos**
 
-- [**lustre-decor**](https://github.com/lehtici4/lustre-decor): e-commerce de laboratório montado em cima de Zero Trust. Acesso administrativo pelo Twingate, WAF com OWASP CRS, mTLS entre os serviços, MFA, cofre OpenBao, Docker Swarm e detecção com Wazuh, Falco e Fail2ban (com regras e decoders que eu escrevi).
+- [**lustre-decor**](https://github.com/lehtici4/lustre-decor): e-commerce de laboratório montado em cima de Zero Trust. Acesso administrativo pelo Twingate, WAF com OWASP CRS, mTLS entre os serviços, MFA, cofre OpenBao, Docker Swarm e detecção com Wazuh, Falco e Fail2ban, incluindo regras e decoders próprios no Wazuh.
 - [**MedMatch**](https://github.com/lehtici4/MedMatch): agendamento de consultas em microsserviços, com pipeline de CI/CD (testes, SAST, SCA) e deploy no Kubernetes por um runner self-hosted.
 
 **Práticas de DevSecOps da faculdade**
