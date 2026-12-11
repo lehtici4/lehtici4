@@ -1,6 +1,6 @@
 ### whoami
 
-Analista e acadêmica de Cibersegurança e estou me preparando pra CompTIA Security+. Estou entrando no meu último ano da faculdade na PUCPR. Gosto mais da parte em que segurança vira coisa concreta: configurar a detecção, escrever a regra, ver o alerta chegar e entender por que ele chegou.
+Sou analista e acadêmica de Cibersegurança (entrando no último ano na PUCPR) e estou me preparando para a CompTIA Security+. O que mais me motiva é entender como os sistemas realmente funcionam: gosto de testar, investigar e buscar formas de melhorar e otimizar tanto a arquitetura quanto a minha própria rotina. Hoje, meus estudos são focados em Cloud e Cibersegurança.
 
 **Projetos**
 
